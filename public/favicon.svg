@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <defs>
+    <linearGradient id="auraGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E2C37E" />
+      <stop offset="50%" stop-color="#B89146" />
+      <stop offset="100%" stop-color="#8A6727" />
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="24" fill="#191614" />
+  <g fill="none" stroke="url(#auraGold)" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M60 18 C36 18 22 36 22 58 C22 76 34 90 50 94" stroke-width="3.2" />
+    <path d="M60 18 C84 18 98 36 98 58 C98 76 86 90 70 94" stroke-width="3.2" />
+    <path d="M26 42 C18 46 15 58 21 69" stroke-width="2.4" />
+    <path d="M29 33 C20 35 14 45 16 56" stroke-width="2" />
+    <path d="M94 42 C102 46 105 58 99 69" stroke-width="2.4" />
+    <path d="M91 33 C100 35 106 45 104 56" stroke-width="2" />
+    <path d="M61 28 L41 86 M61 28 L79 86" stroke-width="5.2" />
+    <path d="M36 74 C48 64 68 62 84 74" stroke-width="4" />
+  </g>
+</svg>
